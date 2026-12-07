@@ -1,5 +1,7 @@
 # Account Focus
 
+> **© 2026 Hitha Kishore. All rights reserved.** Shared for portfolio viewing only. No copying, reuse or derivative work without written permission. See [LICENSE](LICENSE).
+
 **Five accounts a day, why now, and the next move.** Part of [GTM Orbit](https://github.com/hithakishore-all/gtm-orbit).
 
 Account Focus is the daily decision layer inside GTM Orbit. Orbit keeps the customer, the seller and the company's go-to-market strategy connected as account conditions change. Account Focus puts that context to work each morning: it brings forward the five account-and-motion combinations most worth a seller's attention, explains why now, names who to engage, and recommends what to say and do next. Every recommendation links to its evidence, a validator removes any claim it cannot cite, and seller decisions flow back into the orbit.
@@ -310,4 +312,4 @@ More in [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).
 
 ## License
 
-[Apache 2.0](LICENSE)
+© 2026 Hitha Kishore. All rights reserved. This repository is shared for portfolio viewing only; no permission is granted to copy, modify, distribute or use it without written consent. See [LICENSE](LICENSE). Versions published before December 7, 2026 were released under Apache 2.0.
